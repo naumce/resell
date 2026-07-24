@@ -1,0 +1,153 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Active category accent — overridden per category via inline style. */
+    --accent: 14 124 134; /* resin default, as R G B for rgb() */
+    --accent-hex: #0e7c86;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-paper text-ink font-sans antialiased;
+    font-feature-settings: 'ss01', 'cv01';
+  }
+
+  ::selection {
+    background-color: rgb(var(--accent) / 0.9);
+    color: #fff;
+  }
+
+  :focus-visible {
+    outline: 2px solid rgb(var(--accent));
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* Slim, restrained scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgb(0 0 0 / 0.18);
+    border-radius: 999px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgb(0 0 0 / 0.3);
+    background-clip: content-box;
+  }
+}
+
+@layer components {
+  .shell {
+    @apply mx-auto w-full max-w-shell px-gutter;
+  }
+
+  .eyebrow {
+    @apply font-mono text-label uppercase text-concrete;
+  }
+
+  .hairline {
+    @apply border-ink/10;
+  }
+
+  /* Blueprint-like technical grid used behind engineering sections */
+  .technical-grid {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 0.05) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.05) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+
+  /* A clearly-marked stand-in for real photography */
+  .placeholder-surface {
+    position: relative;
+    background-color: theme('colors.bone');
+    background-image:
+      repeating-linear-gradient(
+        45deg,
+        rgb(12 14 15 / 0.04) 0,
+        rgb(12 14 15 / 0.04) 1px,
+        transparent 1px,
+        transparent 12px
+      );
+  }
+  .placeholder-surface--dark {
+    background-color: theme('colors.ink.soft');
+    background-image:
+      repeating-linear-gradient(
+        45deg,
+        rgb(255 255 255 / 0.04) 0,
+        rgb(255 255 255 / 0.04) 1px,
+        transparent 1px,
+        transparent 12px
+      );
+  }
+
+  .accent-text {
+    color: rgb(var(--accent));
+  }
+  .accent-bg {
+    background-color: rgb(var(--accent));
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  .text-pretty {
+    text-wrap: pretty;
+  }
+  /* Masked reveal clip used by ImageReveal / MediaFrame */
+  .clip-hidden {
+    clip-path: inset(0 0 100% 0);
+  }
+  .clip-shown {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* Lenis smooth-scroll base styles */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* Respect user's motion preference everywhere, including CSS animations. */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}

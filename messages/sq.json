@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "title": "Oskarplast — Produkte prej poliesteri të armuar me porosi | Strugë",
+    "description": "Oskarplast projekton, prodhon dhe mirëmban produkte prej poliesteri të armuar: pishina, shatërvanë, rezervuarë, kënde lojërash, sauna dhe anije. Prodhuar në Strugë që nga viti 1990."
+  },
+  "nav": {
+    "products": "Produktet",
+    "about": "Rreth nesh",
+    "projects": "Projektet",
+    "manufacturing": "Prodhimi",
+    "contact": "Kontakt",
+    "quote": "Kërkoni ofertë",
+    "menu": "Menyja",
+    "close": "Mbyll",
+    "brandLine": "Poliester i armuar · Strugë"
+  },
+  "cta": {
+    "quote": "Kërkoni ofertë",
+    "consult": "Kërkoni konsultim",
+    "discuss": "Diskutoni projektin",
+    "explore": "Eksploroni prodhimin",
+    "viewDetails": "Shiko detajet",
+    "allProducts": "Të gjitha produktet",
+    "backToProducts": "Kthehu te produktet",
+    "startProject": "Nisni një projekt"
+  },
+  "sections": {
+    "object": "Produkti",
+    "outcome": "Rezultati",
+    "material": "Materiali",
+    "engineering": "Inxhinieria",
+    "customization": "Personalizimi",
+    "process": "Nga ideja te realizimi",
+    "range": "Gama",
+    "projects": "Projekte të realizuara",
+    "trust": "Rreth kompanisë",
+    "contact": "Kontakt"
+  },
+  "home": {
+    "eyebrow": "Poliester i armuar · me porosi · që nga 1990",
+    "headline": "E kthejmë një kërkesë në një trup të prodhuar me saktësi.",
+    "support": "Oskarplast projekton, prodhon dhe mirëmban konstruksione të rënda prej poliesteri të armuar për shtëpi, hapësira publike dhe industri — nga një punishte 2.500 m² në Strugë.",
+    "categoriesEyebrow": "Çfarë prodhojmë",
+    "categoriesTitle": "Gjashtë fusha, një material.",
+    "categoriesLink": "Shfletoni produktet",
+    "aboutEyebrow": "Rreth kompanisë",
+    "aboutTitle": "Poliester i armuar me porosi që nga 1990.",
+    "aboutBody": "Projektojmë, prodhojmë dhe mirëmbajmë produkte prej poliesteri të armuar për përdorim rezidencial, publik dhe industrial. Çdo trup formësohet, përforcohet dhe përfundohet në punishten tonë në Strugë.",
+    "aboutLink": "Më shumë rreth nesh",
+    "ctaEyebrow": "Filloni",
+    "ctaTitle": "Na tregoni çfarë doni të ndërtoni.",
+    "ctaBody": "Përshkruani projektin tuaj — hapësirën, përdorimin dhe idenë. Do t’ju përgjigjemi me një propozim dhe ofertë."
+  },
+  "process": {
+    "eyebrow": "Nga ideja te realizimi",
+    "title": "Nga një kërkesë te një trup i gatshëm.",
+    "subtitle": "Çdo projekt ndjek të njëjtën rrugë të qartë — nga biseda e parë te dorëzimi.",
+    "steps": [
+      { "title": "Kërkesa & vendi", "text": "Bisedë për nevojën, hapësirën dhe kushtet e vendit." },
+      { "title": "Planifikimi", "text": "Përcaktojmë përmasat, formën dhe opsionet." },
+      { "title": "Përcaktimi i produktit", "text": "Konfirmojmë zgjidhjen dhe ofertën." },
+      { "title": "Prodhimi", "text": "Trupi formësohet dhe përforcohet në punishte." },
+      { "title": "Përgatitja", "text": "Përgatitje inxhinierike dhe përfundim." },
+      { "title": "Dorëzimi", "text": "Transporti te vendi." },
+      { "title": "Montimi", "text": "Montim ose zbatim në terren." },
+      { "title": "Dorëzimi final", "text": "Kontrolli final dhe dorëzimi i projektit." }
+    ]
+  },
+  "products": {
+    "eyebrow": "Produktet",
+    "title": "Gjashtë fusha, një material.",
+    "intro": "Çdo fushë është një detyrë e ndryshme për të njëjtin material — poliester i armuar, i formësuar për një qëllim të caktuar.",
+    "explore": "Hap"
+  },
+  "projects": {
+    "eyebrow": "Projekte të realizuara",
+    "title": "Produktet në mjedise reale.",
+    "intro": "Kjo galeri mbushet me projekte reale të Oskarplast. Elementet e shfaqura janë shembuj derisa të shtohet fotografia reale.",
+    "sectors": {
+      "all": "Të gjitha",
+      "residential": "Rezidenciale",
+      "hospitality": "Mikpritje",
+      "tourism": "Turizëm",
+      "municipal": "Komunale",
+      "industrial": "Industri",
+      "transport": "Transport",
+      "custom": "Me porosi"
+    }
+  },
+  "about": {
+    "eyebrow": "Rreth kompanisë",
+    "title": "Oskarplast",
+    "lead": "Një kompani lider maqedonase e specializuar në produkte prej poliesteri të armuar (fiberglas).",
+    "body": "Themeluar në vitin 1990, kompania operon një objekt prodhimi 2.500 m² në Zonën Industriale të Strugës, Maqedonia e Veriut. Projektojmë, prodhojmë dhe mirëmbajmë konstruksione të rënda prej poliesteri të armuar për përdorim rezidencial, publik dhe industrial.",
+    "factsTitle": "Shkurt",
+    "facts": {
+      "founded": "Themeluar",
+      "foundedValue": "1990",
+      "facility": "Objekti",
+      "facilityValue": "2.500 m², Strugë",
+      "location": "Vendndodhja",
+      "locationValue": "Zona Industriale, Strugë, Maqedonia e Veriut",
+      "material": "Materiali",
+      "materialValue": "Poliester i armuar (fiberglas)"
+    },
+    "capabilitiesTitle": "Çfarë bëjmë",
+    "capabilities": [
+      "Projektim me porosi",
+      "Prodhim i brendshëm",
+      "Montim & zbatim",
+      "Mirëmbajtje"
+    ]
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "title": "Na tregoni çfarë doni të ndërtoni.",
+    "intro": "Përshkruani projektin — llojin e produktit, përdorimin, përmasat e përafërta dhe vendndodhjen. Do t’ju përgjigjemi me një propozim dhe ofertë.",
+    "phoneTitle": "Telefoni",
+    "emailTitle": "Email",
+    "locationTitle": "Vendndodhja",
+    "locationValue": "Zona Industriale, Strugë, Maqedonia e Veriut",
+    "hoursTitle": "Orari",
+    "hoursValue": "Hën – Sht",
+    "orCall": "Ose telefononi drejtpërdrejt"
+  },
+  "form": {
+    "name": "Emri dhe mbiemri",
+    "company": "Kompania",
+    "phone": "Telefoni",
+    "email": "Email",
+    "productType": "Lloji i produktit",
+    "productTypePlaceholder": "Zgjidhni një fushë",
+    "use": "Përdorimi",
+    "usePlaceholder": "p.sh. oborr privat, hotel, komunë…",
+    "dimensions": "Përmasa / kapacitet i përafërt",
+    "location": "Vendndodhja e montimit",
+    "message": "Përshkrimi i projektit",
+    "messagePlaceholder": "Përshkruani idenë tuaj…",
+    "contactMethod": "Mënyra e kontaktit",
+    "contactMethodPhone": "Telefon",
+    "contactMethodEmail": "Email",
+    "submit": "Kërkoni konsultim",
+    "submitting": "Po dërgohet…",
+    "successTitle": "Mesazhi u përgatit",
+    "successBody": "Kjo është një formë demonstruese. Lidhja me email ose CRM shtohet para publikimit.",
+    "disclaimer": "Kjo formë është demonstruese dhe ende nuk dërgon të dhëna.",
+    "required": "Fushë e detyrueshme",
+    "invalidEmail": "Vendosni një email të vlefshëm"
+  },
+  "placeholder": {
+    "badge": "Shembull",
+    "media": "Vend për fotografi",
+    "mediaNote": "Do të zëvendësohet me fotografi reale të Oskarplast.",
+    "illustrative": "Ilustrative",
+    "product": "Emri i produktit — konfirmohet"
+  },
+  "footer": {
+    "tagline": "Produkte prej poliesteri të armuar me porosi, prodhuar në Strugë që nga 1990.",
+    "productsTitle": "Produktet",
+    "companyTitle": "Kompania",
+    "contactTitle": "Kontakt",
+    "rights": "Të gjitha të drejtat e rezervuara.",
+    "disclaimer": "Faqe në ndërtim. Një pjesë e përmbajtjes dhe fotografive janë shembuj."
+  },
+  "language": {
+    "label": "Gjuha"
+  },
+  "reducedMotion": "Lëvizja e reduktuar është aktive."
+}

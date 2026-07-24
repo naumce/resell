@@ -1,0 +1,169 @@
+{
+  "meta": {
+    "title": "Oskarplast — Custom reinforced-polyester products | Struga",
+    "description": "Oskarplast designs, manufactures and maintains reinforced-polyester products: pools, fountains, tanks, playgrounds, saunas and boats. Made in Struga since 1990."
+  },
+  "nav": {
+    "products": "Products",
+    "about": "About",
+    "projects": "Projects",
+    "manufacturing": "Manufacturing",
+    "contact": "Contact",
+    "quote": "Request a quote",
+    "menu": "Menu",
+    "close": "Close",
+    "brandLine": "Reinforced polyester · Struga"
+  },
+  "cta": {
+    "quote": "Request a quote",
+    "consult": "Request a consultation",
+    "discuss": "Discuss your project",
+    "explore": "Explore the engineering",
+    "viewDetails": "View details",
+    "allProducts": "All products",
+    "backToProducts": "Back to products",
+    "startProject": "Start a project"
+  },
+  "sections": {
+    "object": "The product",
+    "outcome": "The outcome",
+    "material": "Material",
+    "engineering": "Engineering",
+    "customization": "Customisation",
+    "process": "From idea to realisation",
+    "range": "Range",
+    "projects": "Completed projects",
+    "trust": "About the company",
+    "contact": "Contact"
+  },
+  "home": {
+    "eyebrow": "Reinforced polyester · custom · since 1990",
+    "headline": "We turn a requirement into a precisely manufactured body.",
+    "support": "Oskarplast designs, manufactures and maintains heavy reinforced-polyester structures for homes, public spaces and industry — from a 2,500 m² workshop in Struga.",
+    "categoriesEyebrow": "What we make",
+    "categoriesTitle": "Six fields, one material.",
+    "categoriesLink": "Browse the products",
+    "aboutEyebrow": "About the company",
+    "aboutTitle": "Custom reinforced polyester since 1990.",
+    "aboutBody": "We design, manufacture and maintain reinforced-polyester products for residential, public and industrial use. Every body is moulded, reinforced and finished in our Struga workshop.",
+    "aboutLink": "More about us",
+    "ctaEyebrow": "Get started",
+    "ctaTitle": "Tell us what you need to build.",
+    "ctaBody": "Describe your project — the space, the use and the idea. We will reply with a proposal and a quote."
+  },
+  "process": {
+    "eyebrow": "From idea to realisation",
+    "title": "From a requirement to a finished body.",
+    "subtitle": "Every project follows the same clear path — from the first conversation to handover.",
+    "steps": [
+      { "title": "Requirement & site", "text": "A conversation about the need, the space and the site conditions." },
+      { "title": "Planning", "text": "We define dimensions, form and options." },
+      { "title": "Product definition", "text": "We confirm the solution and the quote." },
+      { "title": "Manufacturing", "text": "The body is moulded and reinforced in the workshop." },
+      { "title": "Preparation", "text": "Engineering preparation and final finishing." },
+      { "title": "Delivery", "text": "Transport to the site." },
+      { "title": "Installation", "text": "On-site installation or implementation." },
+      { "title": "Handover", "text": "Final inspection and project handover." }
+    ]
+  },
+  "products": {
+    "eyebrow": "Products",
+    "title": "Six fields, one material.",
+    "intro": "Each field is a different task for the same material — reinforced polyester, moulded for a specific purpose.",
+    "explore": "Open"
+  },
+  "projects": {
+    "eyebrow": "Completed projects",
+    "title": "The products in real environments.",
+    "intro": "This gallery fills with real Oskarplast projects. Items shown are placeholders until real photography is added.",
+    "sectors": {
+      "all": "All",
+      "residential": "Residential",
+      "hospitality": "Hospitality",
+      "tourism": "Tourism",
+      "municipal": "Municipal",
+      "industrial": "Industrial",
+      "transport": "Transport",
+      "custom": "Custom"
+    }
+  },
+  "about": {
+    "eyebrow": "About the company",
+    "title": "Oskarplast",
+    "lead": "A leading Macedonian company specialising in reinforced-polyester (fibreglass) products.",
+    "body": "Founded in 1990, the company operates a 2,500 m² facility in the Industrial Zone of Struga, North Macedonia. We design, manufacture and maintain heavy reinforced-polyester structures for residential, public and industrial use.",
+    "factsTitle": "At a glance",
+    "facts": {
+      "founded": "Founded",
+      "foundedValue": "1990",
+      "facility": "Facility",
+      "facilityValue": "2,500 m², Struga",
+      "location": "Location",
+      "locationValue": "Industrial Zone, Struga, N. Macedonia",
+      "material": "Material",
+      "materialValue": "Reinforced polyester (fibreglass)"
+    },
+    "capabilitiesTitle": "What we do",
+    "capabilities": [
+      "Custom design",
+      "In-house manufacturing",
+      "Installation & implementation",
+      "Maintenance"
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Tell us what you need to build.",
+    "intro": "Describe the project — product type, use, approximate dimensions and location. We will reply with a proposal and a quote.",
+    "phoneTitle": "Phone",
+    "emailTitle": "Email",
+    "locationTitle": "Location",
+    "locationValue": "Industrial Zone, Struga, North Macedonia",
+    "hoursTitle": "Hours",
+    "hoursValue": "Mon – Sat",
+    "orCall": "Or call directly"
+  },
+  "form": {
+    "name": "Full name",
+    "company": "Company",
+    "phone": "Phone",
+    "email": "Email",
+    "productType": "Product type",
+    "productTypePlaceholder": "Choose a field",
+    "use": "Intended use",
+    "usePlaceholder": "e.g. private garden, hotel, municipality…",
+    "dimensions": "Approximate dimensions / capacity",
+    "location": "Installation location",
+    "message": "Project description",
+    "messagePlaceholder": "Describe your idea…",
+    "contactMethod": "Preferred contact",
+    "contactMethodPhone": "Phone",
+    "contactMethodEmail": "Email",
+    "submit": "Request a consultation",
+    "submitting": "Sending…",
+    "successTitle": "Message prepared",
+    "successBody": "This is a demo form. Wiring to email or a CRM is added before launch.",
+    "disclaimer": "This form is a demo and does not yet send data.",
+    "required": "Required field",
+    "invalidEmail": "Enter a valid email"
+  },
+  "placeholder": {
+    "badge": "Placeholder",
+    "media": "Photography slot",
+    "mediaNote": "To be replaced with real Oskarplast photography.",
+    "illustrative": "Illustrative",
+    "product": "Product name — to be confirmed"
+  },
+  "footer": {
+    "tagline": "Custom reinforced-polyester products, made in Struga since 1990.",
+    "productsTitle": "Products",
+    "companyTitle": "Company",
+    "contactTitle": "Contact",
+    "rights": "All rights reserved.",
+    "disclaimer": "Website in progress. Some content and images are placeholders."
+  },
+  "language": {
+    "label": "Language"
+  },
+  "reducedMotion": "Reduced motion is active."
+}
